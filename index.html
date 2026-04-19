@@ -1,1 +1,66 @@
-hello world 1
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day3 Blog</title>
+  <meta name="description" content="타이포그래피 중심의 개인 블로그">
+  <link rel="stylesheet" href="src/styles/global.css">
+</head>
+<body>
+  <header>
+    <h1><a href="/">Day3</a></h1>
+    <nav>
+      <a href="#posts">글</a>
+      <a href="#about">소개</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="posts">
+      <h2>최근 글</h2>
+      <ul class="post-list">
+        <li>
+          <time datetime="2026-04-19">2026-04-19</time>
+          <a href="#hello-world">첫 번째 글: 시작</a>
+        </li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <article id="hello-world">
+      <h2>첫 번째 글: 시작</h2>
+      <time datetime="2026-04-19">2026년 4월 19일</time>
+      <p>
+        타이포그래피 중심의 단일 페이지 블로그에 오신 것을 환영합니다.
+        이 공간은 글과 생각을 기록하는 곳입니다.
+      </p>
+      <p>
+        좋은 타이포그래피는 읽는 행위를 잊게 만듭니다.
+        글자와 여백의 조화가 콘텐츠에 집중할 수 있는 환경을 만들어줍니다.
+      </p>
+      <blockquote>
+        타이포그래피는 생각의 건축이다. — 로버트 브링허스트
+      </blockquote>
+      <p>
+        이 블로그는 순수 HTML과 CSS로 만들어졌습니다.
+        프레임워크 없이, 필요한 것만 담았습니다.
+      </p>
+    </article>
+
+    <hr>
+
+    <section id="about">
+      <h2>소개</h2>
+      <p>
+        이 블로그는 다양한 주제를 자유롭게 다루는 개인 공간입니다.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Day3 Blog. All rights reserved.</p>
+  </footer>
+</body>
+</html>
